@@ -1,0 +1,38 @@
+body {
+    font-family: sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.container {
+    width: 350px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+}
+
+button {
+    padding: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+    background: #eee;
+    margin: 8px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+    color: green;
+}
